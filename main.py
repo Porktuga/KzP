@@ -28,5 +28,5 @@ sigma_p = sp.sqrt(p2_mean - p_mean**2)
 iloczyn = sp.simplify(sigma_x * sigma_p)
 warunek = iloczyn >= h/2
 
-# Wynik w terminalu, zasada nieznaczoności Heisenberga
+# Wynik w terminalu, zasada nieznaczoności Heisenberga jest prawdziwa
 print(warunek.subs({h: 1, a: 1}))
